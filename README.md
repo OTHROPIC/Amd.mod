@@ -1,0 +1,2 @@
+# Amd.mod
+CC
